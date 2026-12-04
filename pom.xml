@@ -5,11 +5,11 @@
     <parent>
         <groupId>uk.gov.moj.cpp.common</groupId>
         <artifactId>parent-pom</artifactId>
-        <version>25.104.6</version>
+        <version>25.104.7-M1</version>
     </parent>
 
     <artifactId>common-bom</artifactId>
-    <version>25.104.7-SNAPSHOT</version>
+    <version>25.104.7-M1-SNAPSHOT</version>
     <packaging>pom</packaging>
     <name>CPP Common BOM</name>
     <description>Common bill of materials defining standard versions for dependencies</description>

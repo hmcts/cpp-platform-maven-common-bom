@@ -4,14 +4,18 @@ All notable changes to this project will be documented in this file, which follo
 This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
+
+## [25.104.7-M1] - 2026-12-04
 ### Security
 - Updated the imported `cp-maven-common-bom` (`framework-comon-bom.version`) to 25.104.5: guava 33.5.0-jre →
   33.8.0-jre ([CVE-2026-102554](https://www.cve.org/CVERecord?id=CVE-2026-102554)) and org.json 20251224 → 20260814
   ([CVE-2026-59171](https://www.cve.org/CVERecord?id=CVE-2026-59171))
 
 ### Changed
-- Updated the parent `cpp-platform-maven-parent-pom` to 25.104.6, which manages the Jakarta
-  `com.sun.xml.ws:jaxws-maven-plugin` 4.0.5 ([PEG-3749](https://hmcts.atlassian.net/browse/PEG-3749))
+- Updated the parent `cpp-platform-maven-parent-pom` to 25.104.7-M1, which manages the Jakarta
+  `com.sun.xml.ws:jaxws-maven-plugin` 4.0.5 ([PEG-3749](https://hmcts.atlassian.net/browse/PEG-3749)) and updates
+  `require-latest-versions-enforcer-rule` to 25.104.1, which compares versions on the same Java line
+  ([PEG-3754](https://hmcts.atlassian.net/browse/PEG-3754))
 - Updated the imported `cp-maven-common-bom` to 25.104.5, which also moves `com.sun.xml.bind:jaxb-impl` and `jaxb-core`
   to the Jakarta 4.0.6 ([PEG-3749](https://hmcts.atlassian.net/browse/PEG-3749))
 - `saaj-impl` 1.3.15 → 3.0.6: the managed 1.3.15 (javax SAAJ) overrode the Jakarta SAAJ that CXF 4 brings, so it was
